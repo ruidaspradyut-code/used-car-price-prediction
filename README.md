@@ -131,8 +131,3 @@ Each model was evaluated on both train and test sets using:
 - Random Forest consistently outperforms linear models on this non-linear regression task
 
 ---
-
-## 👤 Author
-
-**Your Name**  
-[LinkedIn](https://www.linkedin.com/in/your-profile) | [GitHub](https://github.com/your-username)
